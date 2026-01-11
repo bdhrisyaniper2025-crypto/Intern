@@ -1,0 +1,7 @@
+name=input("What is your name?")
+age=input("How old are you?")
+city=input("Where are you from?")
+hobby=("What is your favorite hobby?")
+print(f"Welcome {name}!!")
+print(f"You are from {city} and you are {age} years old!!!")
+print(f"You are also interested in {hobby}")
